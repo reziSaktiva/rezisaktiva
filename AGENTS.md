@@ -40,17 +40,39 @@ Project skills live only in `.cursor/skills/`.
 
 ```
 .cursor/skills/
-├── project-os-navigator/     -> Project OS navigation and behavior
-├── proactive-clarification/  -> How to ask when an urgent gap exists
-├── work-report-simple/       -> Plain-language completion report
-├── docs-consistency-audit/   -> Explicit docs audits only
-├── wave-plan/                -> Prepare an approved batch of ready tickets
-├── wave-work/                -> Run a wave Boss Rezi already approved
-├── review-work/              -> UI acceptance walkthrough when Boss Rezi asks
-└── motion/                   -> Motion skill library, not a process skill
+├── project-os-navigator/        -> Project OS navigation and behavior
+├── proactive-clarification/     -> How to ask when an urgent gap exists
+├── work-report-simple/         -> Plain-language completion report
+├── docs-consistency-audit/      -> Explicit docs audits only
+├── wave-plan/                   -> Prepare an approved batch of ready tickets
+├── wave-work/                   -> Run a wave Boss Rezi already approved
+├── review-work/                 -> UI acceptance walkthrough when Boss Rezi asks
+├── motion/                      -> Motion skill library, not a process skill
+├── skill-agent-builder/         -> Build private skill-agent packages for client teams (Cook It Real Good pattern)
+│
+│   Marketing skill library (vendored from coreyhaines31/marketingskills, MIT; see MARKETING_SKILLS.md)
+├── product-marketing/           -> Hub: positioning, ICP, voice; read by other marketing skills first
+├── copywriting/                 -> Marketing page copy
+├── copy-editing/                -> Edit and tighten existing copy
+├── content-strategy/            -> What to write about and why
+├── seo-audit/                   -> Technical and on-page SEO
+├── ai-seo/                      -> AI answer engine optimization (AEO/GEO/LLMO)
+├── site-architecture/           -> Page hierarchy, navigation, URL structure
+├── schema/                      -> Structured data
+├── competitors/                 -> Comparison and alternative pages
+├── competitor-profiling/        -> Dated competitor research profiles
+├── sales-enablement/            -> Decks, one-pagers, objection docs, demo scripts
+├── prospecting/                 -> Outbound targeting and lead sourcing
+├── pricing/                     -> Pricing and packaging
+├── marketing-ideas/             -> SaaS/services marketing idea bank
+├── marketing-psychology/        -> Mental models and psychology
+├── customer-research/           -> Interviews, surveys, voice-of-customer
+└── reverse-engineer-marketing/  -> Growth teardowns with plays to copy
 ```
 
-This project is Cursor-first. Do not create or rely on `.claude/` or `CLAUDE.md`.
+Marketing skills keep upstream content as-is; see `.cursor/skills/MARKETING_SKILLS.md` for source, scope, and update instructions. `skill-agent-builder` is original, not from that upstream repo.
+
+This project is Cursor-first. Do not create or rely on `.claude/` or `CLAUDE.md`. `.claude/skills` is a symlink to `.cursor/skills`, so these also work in Claude Code.
 
 ## Always-On Rules
 
