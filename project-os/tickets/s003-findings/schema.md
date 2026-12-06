@@ -17,9 +17,9 @@ Checked `lib/json-ld.ts` against the `schema` skill's current Google-feature-sup
 | # | Priority | Finding | Fix | Touches |
 |---|----------|---------|-----|---------|
 | ~~1~~ | — | ~~`Person` node has no `image`~~ | **Corrected, not a gap.** `lib/json-ld.test.ts` already locks this on purpose: `personNode()` deliberately omits `image` because the About artwork is a stylized/anonymized placeholder, not an identifiable portrait of Rezi (alt text: "eyes redacted"). The audit's first pass missed that test; implementing it was caught by `pnpm test` and reverted before shipping. | `lib/json-ld.ts` (reverted) |
-| 2 | Low | `CreativeWork` nodes have no `image` | Add `image: item.imageSrc` (the case hero screenshot, already in `WorkItem`) in `creativeWorkNode()`. Data already exists, just wasn't wired into the graph. No test blocks this. **Shipped.** | `lib/json-ld.ts` |
+| 2 | Low | `CreativeWork` nodes have no `image` | Add `image: item.imageSrc` (the case hero screenshot, already in `WorkItem`) in `creativeWorkNode()`. Data already exists, just wasn't wired into the graph. No test blocks this. **Committed — PR #120, not yet merged.** | `lib/json-ld.ts` |
 | 3 | Low | Not validated against Google's Rich Results Test live | This agent didn't run the external validator (risk of interactive-form/CAPTCHA issues in an automated browser session). **Flag as a manual follow-up**: paste a page URL into https://search.google.com/test/rich-results. | N/A — manual |
 
 ## Bottom line
 
-The structured data is already more complete and more correctly scoped (no retired-feature chasing) than most sites this size — including a deliberate, test-locked decision to *not* claim a real portrait where there isn't one. `CreativeWork.image` was the one real, safe gap and is now shipped.
+The structured data is already more complete and more correctly scoped (no retired-feature chasing) than most sites this size — including a deliberate, test-locked decision to *not* claim a real portrait where there isn't one. `CreativeWork.image` was the one real, safe gap and is now committed (PR #120, not yet merged).

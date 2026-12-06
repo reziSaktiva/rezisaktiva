@@ -23,7 +23,7 @@ This file tracks the work approved in `specs/S-003.md`. The site's live copy is 
 - [x] **T-087.1** — Run `seo-audit` against the live site (meta, headings, sitemap/robots, title tags, internal linking). Findings: [`s003-findings/seo-audit.md`](s003-findings/seo-audit.md).
 - [x] **T-087.2** — Run `ai-seo` against the live site (AI-answer-engine readiness: AEO/GEO/LLMO signals). Findings: [`s003-findings/ai-seo.md`](s003-findings/ai-seo.md).
 - [x] **T-087.3** — Run `schema` against `lib/json-ld.ts` and the rendered structured data. Findings: [`s003-findings/schema.md`](s003-findings/schema.md).
-- [x] **T-087.4** — Consolidated fix list below. Nothing has shipped yet — listed items are pending Boss Rezi's go-ahead, per the contract above.
+- [x] **T-087.4** — Consolidated fix list below. 2 of 3 safe items are committed on this branch (PR #120), pending merge; nothing is on `main` yet.
 
 ---
 
@@ -36,8 +36,8 @@ Three audits, one live site, no major gaps — the SEO/schema foundation is alre
 | # | Item | File(s) | Source | Status |
 |---|------|---------|--------|--------|
 | ~~1~~ | ~~Add `Person.image`~~ | — | schema #1 | **Rejected** — `lib/json-ld.test.ts` locks this on purpose: the About artwork is not an identifiable portrait (eyes redacted). Caught by `pnpm test`, reverted. |
-| 2 | Add `CreativeWork.image` per case, using the existing `WorkItem.imageSrc` | `lib/json-ld.ts` | schema #2 | ✅ Shipped |
-| 3 | Add `lastModified` to sitemap entries (build time, every entry) | `app/sitemap.ts` | seo-audit #1 | ✅ Shipped |
+| 2 | Add `CreativeWork.image` per case, using the existing `WorkItem.imageSrc` | `lib/json-ld.ts` | schema #2 | ✅ Committed — PR #120, not yet merged |
+| 3 | Add `lastModified` to sitemap entries (build time, every entry) | `app/sitemap.ts` | seo-audit #1 | ✅ Committed — PR #120, not yet merged |
 
 Verified: `pnpm typecheck`, `pnpm lint` (0 errors), `pnpm test` (92/92 passed) all clean after these two changes.
 

@@ -17,7 +17,7 @@ Checked against the `seo-audit` skill's priority order (crawlability → technic
 
 | # | Priority | Finding | Fix | Touches |
 |---|----------|---------|-----|---------|
-| 1 | Low | Sitemap entries have no `<lastmod>` | Added `lastModified` (build-time date) to every route in `app/sitemap.ts`. **Shipped.** | `app/sitemap.ts` |
+| 1 | Low | Sitemap entries have no `<lastmod>` | Added `lastModified` (build-time date) to every route in `app/sitemap.ts`. **Committed — PR #120, not yet merged.** | `app/sitemap.ts` |
 | 2 | Low | No automated Core Web Vitals check in this audit | Run PageSpeed Insights / Search Console manually (no API key available to this agent) — flag as a manual follow-up, not a code fix | N/A — manual |
 | 3 | Info | Case pages reuse the site-wide OG image, not a per-project screenshot | Already a documented decision in code (`lib/page-metadata.ts`: "Share card = site asset; per-work OG is not a blocker") — not a gap, just confirming it's intentional | N/A |
 
