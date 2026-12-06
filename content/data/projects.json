@@ -2,6 +2,63 @@
   "hiddenIds": ["6"],
   "items": [
     {
+      "id": "8",
+      "slug": "cook-it-real-good-skill",
+      "name": "Cook It Real Good Skill",
+      "year": "2026",
+      "featured": false,
+      "cover": "https://images.unsplash.com/photo-1556910103-1c02745aae4d?q=80&w=2400&auto=format&fit=crop",
+      "listCover": "https://images.unsplash.com/photo-1495521821757-a1efb6729352?q=80&w=2400&auto=format&fit=crop",
+      "liveHref": "https://github.com/reziSaktiva/cook-it-real-good-skill",
+      "gitHref": null,
+      "gallery": [],
+      "outcome": {
+        "id": "Satu paket CLI privat dan empat skill agen untuk editor Cook It Real Good: riset kata kunci, draf resep, olah gambar, dan setup.",
+        "en": "One private CLI package and four agent skills for Cook It Real Good editors: keyword research, recipe drafts, image editing, and setup."
+      },
+      "services": {
+        "id": ["Web Engineer"],
+        "en": ["Web Engineer"]
+      },
+      "locationOrCompany": {
+        "id": "Insvire Omni Technologies, Bandung",
+        "en": "Insvire Omni Technologies, Bandung"
+      },
+      "description": {
+        "id": "Paket Node privat (cirg) untuk tim editorial Cook It Real Good. Perintah init memasang empat skill — riset kata kunci, draf resep, olah gambar, dan setup — ke folder agen yang dipakai editor (Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, Windsurf, OpenCode). CLI yang memegang panggilan ke Notion, DataForSEO, dan WordPress; kata sandi diisi lewat formulir auth lokal, bukan di chat. Rencana kata kunci dan draf resep ditulis ke file lokal dulu untuk ditinjau sebelum dikirim. Satu draf resep sudah dicoba live ke WordPress. Gambar direncanakan sebagai crop plan, lalu diterapkan dengan sharp; font merek ikut di dalam paket privat.",
+        "en": "A private Node package (cirg) for the Cook It Real Good editorial team. init installs four skills — keyword research, recipe draft, image edit, and setup — into the agent folders editors already use (Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, Windsurf, OpenCode). The CLI owns calls to Notion, DataForSEO, and WordPress; passwords go through a local auth form, not the chat. Keyword plans and recipe drafts are written to local files for review before anything is sent. One recipe draft has been tried live on WordPress. Images are planned as a crop plan, then applied with sharp; brand fonts ship inside the private package."
+      },
+      "case": {
+        "period": {
+          "id": "2026",
+          "en": "2026"
+        },
+        "stack": [
+          "Node.js",
+          "sharp",
+          "opentype.js"
+        ],
+        "sections": [
+          {
+            "bullets": {
+              "id": [
+                "Satu paket privat memasang CLI dan empat skill (riset kata kunci, draf resep, olah gambar, setup) ke folder agen yang dipakai editor.",
+                "CLI memegang panggilan Notion, DataForSEO, dan WordPress. Kata sandi lewat formulir auth lokal, bukan di chat.",
+                "Rencana kata kunci dan draf resep mendarat di file lokal untuk ditinjau sebelum ditulis ke Notion atau WordPress. Satu draf resep sudah dicoba live ke WordPress.",
+                "Peran gambar direncanakan sebagai crop plan, lalu diterapkan dengan sharp. Font merek ikut di dalam paket privat."
+              ],
+              "en": [
+                "One private package installs the CLI and four skills (keyword research, recipe draft, image edit, setup) into the agent folders editors already use.",
+                "The CLI owns Notion, DataForSEO, and WordPress calls. Passwords go through a local auth form, not the chat.",
+                "Keyword plans and recipe drafts land in local files for review before anything is written to Notion or WordPress. One recipe draft has been tried live on WordPress.",
+                "Image roles are planned as a crop plan, then applied with sharp. Brand fonts ship inside the private package."
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
       "id": "1",
       "slug": "postific",
       "name": "Postific",
