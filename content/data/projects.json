@@ -17,8 +17,8 @@
         "en": "One private CLI package and four agent skills for Cook It Real Good editors: keyword research, recipe drafts, image editing, and setup."
       },
       "services": {
-        "id": ["Web Engineer"],
-        "en": ["Web Engineer"]
+        "id": ["AI Engineer"],
+        "en": ["AI Engineer"]
       },
       "locationOrCompany": {
         "id": "Insvire Omni Technologies, Bandung",
