@@ -189,6 +189,9 @@ function creativeWorkNode(locale: Locale, item: WorkItem): JsonLdNode {
     inLanguage: locale,
     author: { "@id": personId() },
     url: casePageUrl(locale, item.slug),
+    image: item.imageSrc.startsWith("http")
+      ? item.imageSrc
+      : `${getSiteUrl()}${item.imageSrc}`,
   };
   if (item.liveHrefs.length > 0) {
     node.sameAs = [...item.liveHrefs];
