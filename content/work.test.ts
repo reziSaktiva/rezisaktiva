@@ -31,6 +31,7 @@ describe("project slugs (T-056.2)", () => {
   it("exposes only visible works as public case routes", () => {
     const publicSlugs = publicProjectRows().map((item) => item.slug);
     expect(publicSlugs).toEqual([
+      "cook-it-real-good-skill",
       "postific",
       "cook-it-real-good",
       "minerank",
@@ -57,6 +58,7 @@ describe("work index cards (T-081.1)", () => {
   it("lists the public projects in catalog order in both locales", () => {
     for (const locale of ["id", "en"] as const) {
       expect(WORK_ITEMS[locale].map((item) => item.id)).toEqual([
+        "8",
         "1",
         "2",
         "3",
@@ -77,9 +79,10 @@ describe("work index cards (T-081.1)", () => {
 describe("next project link (T-081.2)", () => {
   it("walks the public order and wraps to the first project", () => {
     const items = WORK_ITEMS.en;
+    expect(nextWorkItem(items, "8")?.id).toBe("1");
     expect(nextWorkItem(items, "1")?.id).toBe("2");
     expect(nextWorkItem(items, "3")?.id).toBe("7");
-    expect(nextWorkItem(items, "7")?.id).toBe("1");
+    expect(nextWorkItem(items, "7")?.id).toBe("8");
   });
 
   it("never points at a hidden project", () => {
