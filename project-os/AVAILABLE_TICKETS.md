@@ -8,7 +8,7 @@ Open work only. Completed ticket history lives in `tickets/`.
 
 **S-003** Marketing content audit ([`specs/S-003.md`](specs/S-003.md)). **T-087** audits (T-087.1–.4) are done; consolidated fix list is in [`tickets/s003-marketing-audit.md`](tickets/s003-marketing-audit.md). 2 of 3 safe fixes committed (sitemap `lastModified`, `CreativeWork.image`) — PR #120, not yet merged; `Person.image` rejected (locked test). `llms.txt` + proof-point consolidation still waiting on Boss Rezi's copy call.
 
-**S-004 / S-005 / S-006** Content & Copy, Sales & GTM, and Strategy audits — opened 2026-12-06, same shape as S-003, not started. [`specs/S-004.md`](specs/S-004.md) / [`specs/S-005.md`](specs/S-005.md) / [`specs/S-006.md`](specs/S-006.md).
+**S-004 / S-005 / S-006** Content & Copy, Sales & GTM, and Strategy audits — opened 2026-12-06, same shape as S-003. **T-088 / T-089 / T-090** audits done 2026-12-07; consolidated fix lists are in `tickets/s004-content-copy-audit.md`, `tickets/s005-sales-gtm-audit.md`, `tickets/s006-strategy-audit.md`. Every visible-copy item waits on Boss Rezi's approval. [`specs/S-004.md`](specs/S-004.md) / [`specs/S-005.md`](specs/S-005.md) / [`specs/S-006.md`](specs/S-006.md).
 
 ## Open Tickets
 
@@ -17,9 +17,9 @@ Open work only. Completed ticket history lives in `tickets/`.
 | **T-084** | Approved copy, ID and EN, per surface | `redesign/monolith` | Copy done (T-084.1–.6); open: T-084.7 work images (Boss Rezi sends Postific + social-platform screenshots) |
 | **T-086** | Cutover | `main` ← `redesign/monolith` | T-084, Boss Rezi approval |
 | **T-087** | SEO, AI-SEO, and schema audit; consolidated fix list | `main` | Audit done; `llms.txt` + proof-point items wait on Boss Rezi's pick |
-| **T-088** | Content & Copy audit; consolidated fix list | `main` | None — ready |
-| **T-089** | Sales & GTM audit within locked soft-CTA model; consolidated fix list | `main` | None — ready |
-| **T-090** | Strategy audit; consolidated fix list | `main` | None — ready |
+| **T-088** | Content & Copy audit; consolidated fix list | `main` | Audit done; fix list (15 items) waits on Boss Rezi's pick |
+| **T-089** | Sales & GTM audit within locked soft-CTA model; consolidated fix list | `main` | Audit done; fix list (9 fit the model, 5 need an ADR change) waits on Boss Rezi's pick |
+| **T-090** | Strategy audit; consolidated fix list | `main` | Audit done; fix list (10 fit, 5 need an ADR change) waits on Boss Rezi's pick |
 
 ## Queue Rules
 
