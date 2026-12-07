@@ -1,0 +1,27 @@
+# Rezi Saktiva
+
+> Senior web engineer in Bandung, Indonesia, with six years of career experience shipping fullstack products (career start June 2020). He leads architecture and code review on web products, from frontend to backend. AI executes the code; he drives the decisions.
+
+Personal site for Rezi Saktiva (rezisaktiva), in English and Indonesian. Currently at Insvire Omni Technologies. No public prices or packages.
+
+## Proof points
+
+Six years of career experience shipping fullstack products, counted from a career start in June 2020 (six full years as of December 2026). This site publishes 50+ architecture decision records (ADRs), each with status, context, decision, and rejected alternatives. Postific, a social media management platform in a Next.js and Bun monorepo, has 770+ commits and was built by directing role-specific AI subagents, with Rezi owning every technical decision. Cook It Real Good: about 500 recipes moved off legacy WordPress in 1–2 days, with SEO kept through structured data.
+
+## Pages
+
+- [Home](https://www.rezisaktiva.space/en): Senior web engineer, selected work, and the About section.
+- [About](https://www.rezisaktiva.space/en#about): Who Rezi is, including the public note on 50+ ADRs.
+- [How I work](https://www.rezisaktiva.space/en/workflow): Doc-first method, written ADRs, and parallel AI orchestration.
+- [Projects](https://www.rezisaktiva.space/en/projects): Public case index.
+- [Postific](https://www.rezisaktiva.space/en/projects/postific): Social media management platform (770+ commits).
+- [Cook It Real Good](https://www.rezisaktiva.space/en/projects/cook-it-real-good): Recipe migration (about 500 recipes).
+- [CIRG Skills Package](https://www.rezisaktiva.space/en/projects/cook-it-real-good-skill): One private CLI and four agent skills for the Cook It Real Good editorial team.
+- [Minerank](https://www.rezisaktiva.space/en/projects/minerank): Resumable article migration, real-time auctions, and a headless blog.
+- [Social platform backend](https://www.rezisaktiva.space/en/projects/backend-platform-sosial): Backend for mobile, web, and admin.
+
+The same paths exist in Indonesian under `/id` (for example [Home (ID)](https://www.rezisaktiva.space/id)).
+
+## Contact
+
+- [Contact](https://www.rezisaktiva.space/en/contact): Write about a role or a project. Replies by email, from Bandung.

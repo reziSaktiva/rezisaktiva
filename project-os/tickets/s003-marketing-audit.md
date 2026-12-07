@@ -23,7 +23,7 @@ This file tracks the work approved in `specs/S-003.md`. The site's live copy is 
 - [x] **T-087.1** — Run `seo-audit` against the live site (meta, headings, sitemap/robots, title tags, internal linking). Findings: [`s003-findings/seo-audit.md`](s003-findings/seo-audit.md).
 - [x] **T-087.2** — Run `ai-seo` against the live site (AI-answer-engine readiness: AEO/GEO/LLMO signals). Findings: [`s003-findings/ai-seo.md`](s003-findings/ai-seo.md).
 - [x] **T-087.3** — Run `schema` against `lib/json-ld.ts` and the rendered structured data. Findings: [`s003-findings/schema.md`](s003-findings/schema.md).
-- [x] **T-087.4** — Consolidated fix list below. 2 of 3 safe items are committed on this branch (PR #120), pending merge; nothing is on `main` yet.
+- [x] **T-087.4** — Consolidated fix list below. Safe items #2 and #3 shipped in PR #120 (merged). #1 stays rejected. #4 and #5 are drafted in `public/llms.txt`, awaiting Boss Rezi's wording approval. T-087 stays Open.
 
 ---
 
@@ -36,17 +36,17 @@ Three audits, one live site, no major gaps — the SEO/schema foundation is alre
 | # | Item | File(s) | Source | Status |
 |---|------|---------|--------|--------|
 | ~~1~~ | ~~Add `Person.image`~~ | — | schema #1 | **Rejected** — `lib/json-ld.test.ts` locks this on purpose: the About artwork is not an identifiable portrait (eyes redacted). Caught by `pnpm test`, reverted. |
-| 2 | Add `CreativeWork.image` per case, using the existing `WorkItem.imageSrc` | `lib/json-ld.ts` | schema #2 | ✅ Committed — PR #120, not yet merged |
-| 3 | Add `lastModified` to sitemap entries (build time, every entry) | `app/sitemap.ts` | seo-audit #1 | ✅ Committed — PR #120, not yet merged |
+| 2 | Add `CreativeWork.image` per case, using the existing `WorkItem.imageSrc` | `lib/json-ld.ts` | schema #2 | ✅ Merged — PR #120 |
+| 3 | Add `lastModified` to sitemap entries (build time, every entry) | `app/sitemap.ts` | seo-audit #1 | ✅ Merged — PR #120 |
 
 Verified: `pnpm typecheck`, `pnpm lint` (0 errors), `pnpm test` (92/92 passed) all clean after these two changes.
 
 ### Needs Boss Rezi's approval (visible content, new file, or account access)
 
-| # | Item | What it needs | Source |
-|---|------|----------------|--------|
-| 4 | Add `/llms.txt` with a short machine-readable identity + proof-points summary | New file; wording is a copy decision | ai-seo #1 |
-| 5 | Consolidate scattered proof-point numbers (~6 years, 50+ ADRs, 770+ commits, ~500 recipes) into one citable block (likely inside #4) | Copy decision | ai-seo #2 |
+| # | Item | What it needs | Source | Status |
+|---|------|----------------|--------|--------|
+| 4 | Add `/llms.txt` with a short machine-readable identity + proof-points summary | New file; wording is a copy decision | ai-seo #1 | Draft prepared in `public/llms.txt`, awaiting Boss Rezi's wording approval |
+| 5 | Consolidate scattered proof-point numbers (career years from June 2020, 50+ ADRs, 770+ commits, ~500 recipes) into one citable block (inside #4) | Copy decision | ai-seo #2 | Draft prepared in `public/llms.txt`, awaiting Boss Rezi's wording approval |
 
 ### Manual follow-ups (outside this agent's tool access)
 
@@ -54,4 +54,4 @@ Verified: `pnpm typecheck`, `pnpm lint` (0 errors), `pnpm test` (92/92 passed) a
 - Confirm Bing Webmaster Tools / Brave index coverage (ai-seo #3)
 - Validate live pages in Google's Rich Results Test (schema #3)
 
-**Next step:** Boss Rezi picks which of #1–5 to ship. #1–3 can go in one small PR with no copy review needed; #4–5 need the copy decision made first.
+**Next step:** Boss Rezi reviews the `public/llms.txt` wording (#4 and #5). Those two items are not approved and are not done. #1 stays rejected. #2 and #3 are already merged (PR #120).
