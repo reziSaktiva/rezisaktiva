@@ -4,12 +4,12 @@
     {
       "id": "8",
       "slug": "cook-it-real-good-skill",
-      "name": "Cook It Real Good Skill",
+      "name": "CIRG Skills Package",
       "year": "2026",
       "featured": false,
       "cover": "https://images.unsplash.com/photo-1556910103-1c02745aae4d?q=80&w=2400&auto=format&fit=crop",
       "listCover": "https://images.unsplash.com/photo-1495521821757-a1efb6729352?q=80&w=2400&auto=format&fit=crop",
-      "liveHref": "https://github.com/reziSaktiva/cook-it-real-good-skill",
+      "liveHref": "https://github.com/reziSaktiva/cirg-skills-package",
       "gitHref": null,
       "gallery": [],
       "outcome": {
