@@ -4,7 +4,7 @@
 
 * **Phase / Milestone:** Validation · R1 MVP Clarity **exited** (Hybrid lean live) · **S-002 Monolith redesign live on production** (cutover 2026-11-23, PR #112)
 * **Active Mode:** Redesign post-cutover (**S-002**, ADR-052 / ADR-053): the Monolith design is on production; **T-086.4** smoke check ✅; closing out with the 24 h watch and cleanup. Before that: Validation — **T-059** ✅ (ADR-047, production send confirmed); **S-001** ✅ Project OS English (ADR-049); **T-058** ✅; **T-057** ✅; **T-056** ✅; R1 remains exited
-* **Top Next Tasks:** **T-086.5** 24 h production watch, then **T-086.6** cleanup and S-002 close; **T-084.7** Postific + social screenshots; **T-087** (**S-003**) audits done, fix list pending Boss Rezi's pick (PR #120); **T-088/T-089/T-090** (**S-004/S-005/S-006**) Content & Copy, Sales & GTM, and Strategy audits opened, not started — [`AVAILABLE_TICKETS.md`](AVAILABLE_TICKETS.md)
+* **Top Next Tasks:** **T-086.5** 24 h production watch, then **T-086.6** cleanup and S-002 close; **T-084.7** Postific + social screenshots; **T-087** (**S-003**) audits done, fix list pending Boss Rezi's pick (PR #120); **T-088/T-089/T-090** (**S-004/S-005/S-006**) Content & Copy, Sales & GTM, and Strategy audits done 2026-12-07; fix lists await Boss Rezi's picks (PR #122) — [`AVAILABLE_TICKETS.md`](AVAILABLE_TICKETS.md)
 * **Blocker:** None
 * **Known Issues:** None (KI-001 / KI-002 closed: `rezisaktiva` theme = `shared.css` mockup)
 * **Ticket queue:** [`AVAILABLE_TICKETS.md`](AVAILABLE_TICKETS.md) lists open work only. Ticket history lives in [`tickets/`](tickets/) (`discovery.md` / `bootstrap.md` / `r1.md` / `r2.md` / `s001-project-os-english.md` / `s002-monolith-redesign.md`) + [`R1_COMPLETE.md`](R1_COMPLETE.md)
