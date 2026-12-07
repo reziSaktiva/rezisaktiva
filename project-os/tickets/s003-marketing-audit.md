@@ -55,3 +55,5 @@ Verified: `pnpm typecheck`, `pnpm lint` (0 errors), `pnpm test` (92/92 passed) a
 - Validate live pages in Google's Rich Results Test (schema #3)
 
 **Next step:** Boss Rezi reviews the `public/llms.txt` wording (#4 and #5). Those two items are not approved and are not done. #1 stays rejected. #2 and #3 are already merged (PR #120).
+
+**Coupling:** `public/llms.txt` lists the case as "CIRG Skills Package". If T-088 fix #12 renames it, update the file in the same change. The file holds no year count, so it does not go stale each year.
